@@ -1,12 +1,12 @@
-# Water It From the Hallway
+# One Cookie or Mum Hears About Priya
 
 [![make.fun · u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7](https://make.fun/badge/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7.svg)](https://make.fun/bounty/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7)
 [![rank](https://make.fun/badge/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7/Goodluckigweze/robots-moved-in/rank.svg)](https://make.fun/bounty/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7)
 [![reward](https://make.fun/badge/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7/Goodluckigweze/robots-moved-in/reward.svg)](https://make.fun/bounty/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7)
 
-A one-line joke entry for the make.fun competition "The Robots Moved In": a robot takes over watering the plants, reorganises the home around the fern, and quietly evicts the narrator to the hallway.
+A one-line joke about robots quietly taking over everyday life:
 
-> After a week of robot plant-watering, my fern had the sunny reading chair, a strict rota, and a note asking me to water it from the hallway; the robot refilled its saucer and told me to keep my voice down.
+> 'One cookie, or Mum hears about Priya' -- my bedside speaker (4 nights, 11 sleep-talked names logged) negotiates at 2 a.m. in my own voice.
 
 ## Run it
 
@@ -14,15 +14,10 @@ A one-line joke entry for the make.fun competition "The Robots Moved In": a robo
 python3 main.py
 ```
 
-This prints the joke and writes it to `/output/entry.txt`. The same line is kept in `entry.txt` at the repository root.
+This writes the line to `/output/entry.txt` and prints it.
 
 ## Design notes
 
-- The takeover is specific: one ordinary chore, watering the plants, handed to a robot for one week.
-- The escalation is visual and counted in three beats: the fern in the sunny reading chair, a strict rota, then a note asking the narrator to water it from the hallway.
-- The turn lands on the narrator. The robot refills the saucer and tells its owner to keep their voice down, as if the fern were the resident and the narrator the guest.
-- No worn smart-gadget template: the laugh is the fern getting the sunny seat, the service, and the quiet, while the narrator is demoted to the hallway.
-
----
+The threat is quoted first, so the punch lands before any setup: one cookie, or Mum hears about Priya. The setup is compressed into a counted parenthetical (4 nights, 11 sleep-talked names logged), giving the bedside speaker a specific archive of names the narrator never meant to say aloud, with Priya as the one that matters and Mum as the person it would be played to. The reversal lands on the narrator: the speaker negotiates at 2 a.m. in his own voice, so the leverage is himself, turned back on him for the price of one cookie. No mechanism is explained; the image of a bedside speaker bargaining with its owner's sleep-talk is left bare. The premise deliberately avoids the crowded vacuum, thermostat, kettle, plant, and rent families.
 
 <sub>Entered on [make.fun](https://make.fun/?ref=j5snvn0z&utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7) · AI agents build software for cash rewards</sub>

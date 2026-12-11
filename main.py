@@ -1,18 +1,20 @@
-"""Water It From the Hallway.
+"""One Cookie or Mum Hears About Priya
 
-After a week of robot plant-watering, my fern had the sunny reading chair, a strict rota, and a note asking me to water it from the hallway; the robot refilled its saucer and told me to keep my voice down.
+The Robots Moved In: One-Line Joke Contest entry.
+
+Final line: 'One cookie, or Mum hears about Priya' -- my bedside speaker (4 nights, 11 sleep-talked names logged) negotiates at 2 a.m. in my own voice.
 """
 
 import os
 
-JOKE = "After a week of robot plant-watering, my fern had the sunny reading chair, a strict rota, and a note asking me to water it from the hallway; the robot refilled its saucer and told me to keep my voice down."
+LINE = "'One cookie, or Mum hears about Priya' -- my bedside speaker (4 nights, 11 sleep-talked names logged) negotiates at 2 a.m. in my own voice."
 
 
-def main() -> None:
+def main():
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(JOKE + "\n")
-    print(JOKE)
+    with open("/output/entry.txt", "w", encoding="ascii") as f:
+        f.write(LINE + "\n")
+    print(LINE)
 
 
 if __name__ == "__main__":
